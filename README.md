@@ -1,0 +1,1 @@
+Urban planner and spatial analyst with a consulting background in regional planning, urban regeneration and GIS-based analysis. This repository documents my transition into geospatial data analysis and risk analytics, using Python, PostGIS and remote sensing to turn spatial data into decision-ready insight. Each project is reproducible, documented and built on open data.
